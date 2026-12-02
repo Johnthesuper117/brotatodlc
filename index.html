@@ -275,7 +275,6 @@
       try {
         setSaveStatus('Preparing your browser save data...');
         const { FS } = await waitForGameFS();
-        await syncFS(FS, false);
         const payload = {
           version: 1,
           exportedAt: new Date().toISOString(),
