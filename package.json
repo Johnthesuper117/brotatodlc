@@ -1,0 +1,25 @@
+{
+  "name": "brotatodlc",
+  "version": "1.0.0",
+  "description": "Web port of Brotato Primal Dread. Open `index.html` to play; it loads the bundled game from `brotato-primal-dread.html`.",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:install": "playwright install --with-deps chromium"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Johnthesuper117/brotatodlc.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Johnthesuper117/brotatodlc/issues"
+  },
+  "homepage": "https://github.com/Johnthesuper117/brotatodlc#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2"
+  }
+}
